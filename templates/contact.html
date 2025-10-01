@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Message Received</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <h1>Thank You!</h1>
+    </header>
+
+    <section>
+        <p>Hi <b>{{ name }}</b>, your message has been received.</p>
+        <br>
+        <p>Email   : {{ email }}</p>
+        <p>Message : {{ message }}</p>
+    </section>
+
+    <footer>
+        <a href="/">← Back to Home</a>
+    </footer>
+</body>
+</html>
